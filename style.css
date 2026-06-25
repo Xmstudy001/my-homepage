@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5;
+    font-family: "微软雅黑", sans-serif;
+    color: #333;
+    transition: 0.3s all;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.page-wrap {
+    display: flex;
+}
+
+.sidebar {
+    width: 200px;
+    background-color: #f0eef8;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.avatar img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.sidebar h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.sidebar p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.countdown{
+    margin:20px 0;
+    color:#5a4fcf;
+}
+.countdown h4{
+    margin-bottom:6px;
+}
+
+.nav button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #e6e1f5;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.nav button.active {
+    background-color: #5a4fcf;
+    color: white;
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px 20px;
+}
+
+section {
+    padding: 20px 16px;
+    margin-bottom: 30px;
+    background-color: #fafafa;
+    border-radius: 8px;
+}
+
+section h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.about {
+    border-left: 4px solid #5a4fcf;
+}
+
+.skill-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-card {
+    width: 140px;
+    padding: 12px;
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.skill-card h4 {
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.skill-card p {
+    font-size: 12px;
+    color: #666;
+}
+
+.carousel-wrap{
+    position:relative;
+    overflow:hidden;
+    height:220px;
+}
+.carousel-box{
+    display:flex;
+    height:180px;
+    transition:0.4s;
+}
+.work-card {
+    min-width: calc(100% / 3);
+    padding:0 7px;
+}
+.work-cover {
+    height: 140px;
+    border-radius:8px 8px 0 0;
+}
+.work-card p {
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+    background:#fff;
+    border-radius:0 0 8px 8px;
+}
+.prev,.next{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    width:30px;
+    height:30px;
+    border:none;
+    border-radius:50%;
+    background:#5a4fcf;
+    color:#fff;
+    cursor:pointer;
+    z-index:9;
+}
+.prev{left:5px;}
+.next{right:5px;}
+.dot-group{
+    display:flex;
+    gap:6px;
+    justify-content:center;
+    margin-top:8px;
+}
+.dot-group span{
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    background:#ccc;
+    cursor:pointer;
+}
+.dot-group span.active{
+    background:#5a4fcf;
+}
+
+#msgInput{
+    width:100%;
+    height:90px;
+    padding:8px;
+    border:1px solid #ddd;
+    border-radius:4px;
+    resize:none;
+    margin-bottom:8px;
+}
+#send{
+    padding:6px 16px;
+    border:none;
+    background:#5a4fcf;
+    color:#fff;
+    border-radius:4px;
+    cursor:pointer;
+    margin-bottom:10px;
+}
+.msg-item{
+    display:flex;
+    justify-content:space-between;
+    padding:6px 8px;
+    background:#fff;
+    border-radius:4px;
+    margin:5px 0;
+    border:1px solid #eee;
+}
+.del{
+    border:none;
+    background:#ff6b6b;
+    color:#fff;
+    padding:2px 6px;
+    border-radius:3px;
+    cursor:pointer;
+}
+
+#darkBtn{
+    position:fixed;
+    right:22px;
+    bottom:22px;
+    padding:9px 15px;
+    border-radius:30px;
+    border:none;
+    background:#5a4fcf;
+    color:#fff;
+    cursor:pointer;
+}
+
+body.dark{
+    background:#212121;
+    color:#eee;
+}
+body.dark .container,
+body.dark .sidebar,
+body.dark section,
+body.dark .skill-card,
+body.dark .work-card,
+body.dark .msg-item{
+    background:#303030;
+    color:#eee;
+}
+body.dark .skill-card p{
+    color:#ccc;
+}
+
+.tab-btn-group{
+    display:flex;
+    gap:8px;
+    margin-bottom:12px;
+}
+.tab-btn{
+    padding:6px 14px;
+    border:1px solid #5a4fcf;
+    background:#fff;
+    border-radius:4px;
+    cursor:pointer;
+}
+.tab-btn.active{
+    background:#5a4fcf;
+    color:#fff;
+}
+.tab-content{
+    display:none;
+}
+.tab-content.active{
+    display:block;
+}
+
+/* 时间轴样式 */
+.timeline {
+    border-left: 3px solid #5a4fcf;
+    padding-left: 20px;
+    margin-left: 10px;
+}
+.tl-node {
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    position: relative;
+}
+.tl-node::before {
+    content: '';
+    width: 12px;
+    height: 12px;
+    background: #5a4fcf;
+    border-radius: 50%;
+    position: absolute;
+    left: -27px;
+    top: 4px;
+}
+.tl-week {
+    font-size: 12px;
+    color: #888;
+}
